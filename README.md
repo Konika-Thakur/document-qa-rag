@@ -8,3 +8,5 @@ Ask questions about a PDF, PowerPoint, Excel or text file.
 Run the app: `npx serve web`. Run the tests: `node --test tests/*.mjs`.
 
 Limits: the web version copies answers from the text and does not write new ones. It reads the first 600 passages and cannot read scanned pages.
+
+Live app: https://document-qa-rag-one.vercel.app
