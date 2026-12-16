@@ -1,0 +1,5 @@
+Northwind Home is a fictional furniture shop used for this demo. The shop opened in 2016 and sells sofas, tables and lamps online.
+Returns policy. Customers have 30 days to return a product from the date of delivery. The product must be unused and in its original box. Refunds are paid to the original card within five working days. Made-to-order sofas cannot be returned unless they arrive damaged.
+Delivery. Small items such as lamps are sent by courier and arrive in two to four days. Large items such as sofas are delivered by a two-person team, who will carry the item to a room of your choice. Delivery is free for orders above 200 dollars. Below that amount the delivery fee is 15 dollars.
+Warranty. Every sofa frame has a ten-year warranty. Fabric and cushions have a two-year warranty. Lamps have a one-year warranty, which covers electrical faults only.
+Support. The support team answers calls from Monday to Saturday, between 9 am and 6 pm. The team replies to emails within one working day. Priya Nair leads the support team.
