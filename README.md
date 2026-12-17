@@ -25,6 +25,9 @@ flowchart LR
 
 ```bash
 npx serve web
-``` Run the tests: `node --test tests/*.mjs`.
+
+# tests
+node --test tests/*.mjs
+```
 
 Limits: the web version copies answers from the text and does not write new ones. It reads the first 600 passages and cannot read scanned pages.
